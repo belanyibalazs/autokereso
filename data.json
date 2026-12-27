@@ -1,11 +1,11 @@
 {
  "frissitve": "2026-12-27",
  "allapot": "keres",
- "osszegzes": "A kereten belül a szegedi Mazda CX-3-at nézném meg először. A győri fehér CX-3 még jobb: ha 4,8 millióért odaadják, az az első. Kevés kilométerrel a két pápai Kia Stonic jó, automatából a budapesti Kia Niro.",
+ "osszegzes": "Elsőnek a szegedi Mazda CX-3-at nézném meg.",
  "valtozas": [
+  "Három Toyota C-HR került fel.",
   "Átnéztük a hirdetések képeit, és azok alapján is rangsoroltunk.",
-  "A piros szegedi Stonic lejjebb került: a szervizkönyvében csak egy bejegyzés látszik.",
-  "A gyöngyösi CX-3 kiesett: sok kilométer, karcos eleje."
+  "A piros szegedi Stonic lejjebb került: a szervizkönyvében csak egy bejegyzés látszik."
  ],
  "autok": [
   {
@@ -120,6 +120,119 @@
     "https://img.hasznaltautocdn.com/640x480/23856451/35523797.jpg"
    ],
    "fotok": "Ezüst, sérülés nem látszik, az ülések tiszták. Az órán 77 860 kilométer van. A szervizkönyvről nincs kép. A szélvédőn külföldinek látszó matrica van, ezért lehet, hogy behozták."
+  },
+  {
+   "id": "23840705",
+   "nev": "Toyota C-HR 1.2T Dynamic Comfort",
+   "ev": "2018/9",
+   "km": 141198,
+   "ar": 4890000,
+   "valto": "kézi",
+   "hely": "Debrecen",
+   "elado": "Road Service Kft. (Toyota-kereskedő)",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.2t_dynamic_comfort_jbl_hang-23840705",
+   "jo": "A legszebb a három közül, és Toyota-kereskedő árulja minősített használt autóként. Jól felszerelt, műszaki 2028 szeptemberéig.",
+   "figyelj": "90 ezerrel a keret fölött van. Kis turbós motorja van, bár egy lengyel szerelőműhely tapasztalata szerint 150 ezer kilométerig nem volt vele komoly gond. A garancia hosszát nem írják.",
+   "fotok": "Gyöngyházfehér, fekete tetővel, sérülés nem látszik. A belseje tiszta, a kormány kicsit fényes. Az óraállásról és a szervizkönyvről nincs kép.",
+   "cimke": "A legszebb C-HR",
+   "kerdes": "Mennyi garancia jár rá, és odaadják-e 4,8 millióért?",
+   "felszereltseg": [
+    "JBL hangrendszer",
+    "Ülésfűtés",
+    "Tolatókamera",
+    "Kétzónás klíma",
+    "Holttérfigyelő",
+    "Kulcs nélküli indítás"
+   ],
+   "muszaki": "2028/9",
+   "ellenorizve": "2026-12-27",
+   "elozo_ar": null,
+   "uj": false,
+   "csoport": "kedvenc",
+   "eredet": "nem írják",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23840705/35401244.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23840705/35401249.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23840705/35401253.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23840705/35401261.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23840705/35401271.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23840705/35401282.jpg"
+   ]
+  },
+  {
+   "id": "23847391",
+   "nev": "Toyota C-HR 1.8 Hybrid Comfort Business",
+   "ev": "2019/3",
+   "km": 169000,
+   "ar": 4990000,
+   "valto": "automata",
+   "hely": "Budapest XIII.",
+   "elado": "Hibridauto.hu Magyarország Kft.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.8_hybrid_comfort_business_e-cvt_2_tulaj_vegig_szervizelt_1_plusz_2_ev_garancia-23847391",
+   "jo": "Hibrid és automata. Ez a hajtás a C-HR legmegbízhatóbb változata. A hirdetés szerint végig szervizelték, 1 év garanciával adják, ami 3 évre bővíthető.",
+   "figyelj": "190 ezerrel a keret fölött van, és közel 170 ezer kilométert futott. A hibrid akkumulátort Toyota-szervizben nézessétek meg.",
+   "fotok": "Fekete, sérülés nem látszik, a belseje rendben van. Az órán 169 925 kilométer van. Ég a guminyomás-figyelmeztető lámpa, erre kérdezzetek rá. A szervizkönyvről nincs kép.",
+   "cimke": "Hibrid, automata",
+   "kerdes": "Megvan-e a hibrid akkumulátor friss mérése, és mennyit engednek az árból?",
+   "felszereltseg": [
+    "Távolságtartó tempomat",
+    "Ülésfűtés",
+    "Tolatókamera",
+    "Kétzónás klíma",
+    "Sávtartó",
+    "Kulcs nélküli indítás"
+   ],
+   "muszaki": "2027/5",
+   "ellenorizve": "2026-12-27",
+   "elozo_ar": null,
+   "uj": false,
+   "csoport": "kedvenc",
+   "eredet": "nem írják",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23847391/35392926.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23847391/35392922.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23847391/35392911.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23847391/35392915.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23847391/35392919.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23847391/35392916.jpg"
+   ]
+  },
+  {
+   "id": "23861818",
+   "nev": "Toyota C-HR 1.2T Comfort",
+   "ev": "2018/8",
+   "km": 122400,
+   "ar": 4850000,
+   "valto": "kézi",
+   "hely": "Sopron",
+   "elado": "Körforgalom 2005 Kft. (kereskedő)",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.2t_comfort-23861818",
+   "jo": "Ez van a legközelebb a kerethez, és ez futott a legkevesebbet a három közül. A hirdetés szerint vezetett szervizkönyve van. Műszaki 2027 decemberéig.",
+   "figyelj": "50 ezerrel a keret fölött van. Kis turbós motorja van. A hirdetés csak garantált kilométert említ, garanciát nem.",
+   "fotok": "Szürkésezüst, sérülés nem látszik, a belseje nagyon tiszta. Az órán 122 429 kilométer van, egyezik a hirdetéssel. A szervizkönyvről nincs kép.",
+   "cimke": "A legközelebb a kerethez",
+   "kerdes": "Ad-e a kereskedő garanciát, és odaadja-e 4,8 millióért?",
+   "felszereltseg": [
+    "Navigáció",
+    "Tolatókamera",
+    "Távolságtartó tempomat",
+    "Kétzónás klíma",
+    "Könnyűfém felni"
+   ],
+   "muszaki": "2027/12",
+   "ellenorizve": "2026-12-27",
+   "elozo_ar": null,
+   "uj": false,
+   "csoport": "kedvenc",
+   "eredet": "nem írják",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23861818/35654439.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23861818/35654437.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23861818/35600226.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23861818/35600540.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23861818/35654441.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23861818/35654445.jpg"
+   ]
   },
   {
    "id": "23797435",
@@ -369,11 +482,6 @@
    "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_revolution_automata-23790083"
   },
   {
-   "nev": "Toyota C-HR hibrid",
-   "ok": "A vállalható példányok 4,99 milliónál kezdődnek, 169 ezer kilométerrel.",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr"
-  },
-  {
    "nev": "Mazda CX-30",
    "ok": "Tetszik, de drága: ebben a keretben nem számolunk vele.",
    "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-30"
@@ -397,6 +505,28 @@
    "nev": "Hyundai Kona 1.0 turbó",
    "ok": "Szép, és 4,5 millióért 2020-as, 77 ezer kilométeres is van. Csak a kis turbós motor miatt maradt ki. Ha ez nem gond, szóljatok.",
    "url": "https://www.hasznaltauto.hu/szemelyauto/hyundai/kona"
+  },
+  {
+   "nev": "Toyota C-HR hibrid, 2017-es",
+   "ok": "4,7 millióba kerül, de 240 ezer kilométert futott, és 2018 előtti.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.8_hybrid_active_e-cvt_villamar-23088673"
+  },
+  {
+   "nev": "Toyota C-HR hibrid, 178 ezer km",
+   "ok": "5 millió, és nincs szervizkönyve.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.8_hybrid_active_ulesfutessel_e-cvt-23776141"
   }
- ]
+ ],
+ "kedvenc_cim": "Toyota C-HR",
+ "kedvenc_szoveg": "4,8 millió alatt most nincs jó, legalább 2018-as. Ez a három van hozzá a legközelebb, alkuval beférhetnek.",
+ "kereses": {
+  "keret": "4,8 M Ft",
+  "evjarat": "2018-tól",
+  "futas": "100 e km alatt",
+  "motor": "Benzin, hibrid",
+  "valto": "Kézi vagy automata",
+  "elado": "Garanciával",
+  "kedvenc": "Toyota C-HR, Mazda CX-3",
+  "nemkell": "Suzuki, nagy SUV, dízel"
+ }
 }
