@@ -32,10 +32,11 @@ h2{font-size:clamp(34px,5vw,48px);text-align:center;margin:96px 0 28px}
 .seg{display:flex;width:max-content;max-width:100%;margin:0 auto 36px;background:var(--fill);border-radius:999px;padding:3px}
 .seg button{min-height:40px;padding:0 20px;border-radius:999px;font-size:15px;font-weight:500}.seg [aria-pressed=true]{background:var(--seg);box-shadow:0 1px 4px rgba(0,0,0,.14)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--card);border-radius:22px;overflow:hidden;display:block;width:100%}
+.card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;background:var(--card);border-radius:22px;overflow:hidden;width:100%}
 .card .in{padding:20px 22px 24px;display:block}.card b{display:block;font-size:19px;font-weight:600;letter-spacing:-.015em;line-height:1.25}.card span span{display:block}
 .card .meta{font-size:15px}.card .pr{font-weight:600;margin-top:12px}.over{font-size:14px;color:light-dark(#b64400,#ff9f0a);font-weight:400}
-@media(hover:hover){.card:hover img,.ph:hover img{transform:scale(1.03)}}
+.tile .ph img,.card .ph img{transform:scale(1.13)}
+@media(hover:hover){.card:hover .ph img,.tile .ph:hover img{transform:scale(1.16)}}
 .none{text-align:center;color:var(--mut)}
 .acc{max-width:780px;margin:auto}.acc details{border-top:1px solid var(--line)}.acc details:last-child{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;font-size:21px;font-weight:600;letter-spacing:-.018em;padding:22px 40px 22px 0;position:relative}summary::-webkit-details-marker{display:none}
