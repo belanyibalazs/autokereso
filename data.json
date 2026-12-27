@@ -518,7 +518,7 @@
   }
  ],
  "kedvenc_cim": "Toyota C-HR",
- "kedvenc_szoveg": "4,8 millió alatt most nincs jó, legalább 2018-as. Ez a három van hozzá a legközelebb, alkuval beférhetnek.",
+ "kedvenc_szoveg": "4,8 millió alatt most nincs jó, legalább 2018-as. Ezek vannak hozzá a legközelebb, alkuval beférhetnek.",
  "kereses": {
   "keret": "4,8 M Ft",
   "evjarat": "2018-tól",
@@ -528,5 +528,17 @@
   "elado": "Garanciával",
   "kedvenc": "Toyota C-HR, Mazda CX-3",
   "nemkell": "Suzuki, nagy SUV, dízel"
+ },
+ "toplistak": {
+  "kezi": [
+   "23698215",
+   "23756712",
+   "23856451"
+  ],
+  "auto": [
+   "23821565",
+   "23847391",
+   "23865014"
+  ]
  }
 }
