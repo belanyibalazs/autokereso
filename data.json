@@ -1,12 +1,51 @@
 {
- "frissitve": "2026-12-27",
+ "frissitve": "2027-01-02",
  "allapot": "keres",
- "osszegzes": "Elsőnek a szegedi Mazda CX-3-at érdemes megnézni.",
+ "osszegzes": "Elsőnek a budapesti Kia Stonicot érdemes megnézni.",
  "valtozas": [
-  "A cél 4,5 millió, alku után.",
-  "A minőség az első: a gyenge pontú autók kikerültek a listáról."
+  "Az élen a budapesti Kia Stonic áll, igazolt Kia-szervizmúlttal, 4,49 millióért. A kaposvári Mazda CX-3 100 ezer forinttal olcsóbb, mint december végén.",
+  "Ma minden forrást újra átnéztünk: jobb autót nem találtunk, a listáról egy sem kelt el. Három Stonic adata december 30-i.",
+  "Új Toyota C-HR most sincs a kereten belül."
  ],
  "autok": [
+  {
+   "elozo_ar": null,
+   "uj": true,
+   "ellenorizve": "2027-01-02",
+   "id": "23751146",
+   "nev": "Kia Stonic 1.4 LX Exclusive",
+   "ev": "2019/10",
+   "km": 108341,
+   "ar": 4490000,
+   "valto": "kézi",
+   "hely": "Budapest",
+   "elado": "magánszemély",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_lx_exclusive_mo-i_1_tulajdonos_blue16_lopasgatlo_vegig_markaszerviz_szamlak-23751146",
+   "jo": "A legjobban igazolt múltú autó a listán. Itthon vették újonnan, egy tulajdonosa volt, és a szervizkönyvében nyolc pecsétes Kia-szerviz látszik, az utolsó 2026 októberében. A számlák is megvannak. A hirdetés szerint sérülésmentes, minden eleme gyári fényezésű. Motorja turbó nélküli.",
+   "figyelj": "4,49 millió, tehát alku nélkül is belefér. A hirdetés december 27-i másolatán 4,19 milliós akciós ár is szerepelt: erre hivatkozva érdemes alkudni. Magánszemély adja el, ezért garancia nincs: vétel előtt vigyétek el független átvizsgálásra. 108 ezer kilométert futott, kicsivel többet a kértnél. A műszakija 2027 októberéig szól. 99 lóerős, kézi klímás.",
+   "fotok": "Sötétbarna, sérülés nem látszik, a belseje tiszta. Az órán 108 341 kilométer van, egyezik a hirdetéssel és a szervizkönyvvel. A szervizek 2020-tól 2026-ig minden évben megvannak. Hibajelző lámpa nem látszik.",
+   "cimke": "Saját ajánlásom",
+   "kerdes": "Él-e még a 4,19 milliós akciós ár, és elvihető-e az autó Kia-szervizbe átvizsgálásra?",
+   "felszereltseg": [
+    "Apple CarPlay, Android Auto",
+    "Tempomat",
+    "Sávtartó",
+    "Kézi klíma",
+    "Könnyűfém felni",
+    "Riasztó"
+   ],
+   "muszaki": "2027/10",
+   "csoport": "top",
+   "eredet": "igen",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23751146/34102674.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23751146/34102658.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23751146/34102650.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23751146/34102679.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23751146/34102678.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23751146/34102648.jpg"
+   ]
+  },
   {
    "id": "23698215",
    "nev": "Mazda CX-3 2.0 Emotion",
@@ -17,9 +56,9 @@
    "hely": "Szeged",
    "elado": "Linartech Autószalon (kereskedő)",
    "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_emotion_magyarorszagi_markakereskedesbol_leinformalhato-23698215",
-   "jo": "A legjobban igazolt múltú magyar autó a listán. Itthon vették újonnan, és a képeken végigkövethető a Mazda digitális szerviztörténete: évente többször is járt szervizben. Fékek, gyertyák és váltóolaj is volt már cserélve. A motorja turbó nélküli, a kereskedő garanciát ad.",
+   "jo": "Jól igazolt múltú magyar autó, a legjobban bizonyított motorral. Itthon vették újonnan, és a képeken végigkövethető a Mazda digitális szerviztörténete: évente többször is járt szervizben. Fékek, gyertyák és váltóolaj is volt már cserélve. A motorja turbó nélküli, a kereskedőnél garancia is köthető rá.",
    "figyelj": "4,79 millió, tehát kb. 290 ezret kellene alkudni. Van mivel: most esedékes a szervize, kézi klímás, és nem gyári a felnije. 122 ezer kilométer van benne, több a kértnél. A csomagtartója kicsi, 287 liter.",
-   "cimke": "Saját ajánlásom",
+   "cimke": "A legjobb CX-3",
    "kerdes": "Mennyi az utolsó ára az esedékes szervizzel együtt, és mire szól a garancia?",
    "felszereltseg": [
     "Kézi klíma",
@@ -29,11 +68,12 @@
     "6 hangszóró"
    ],
    "muszaki": "2028/5",
-   "ellenorizve": "2026-12-27",
+   "ellenorizve": "2027-01-02",
    "elozo_ar": null,
    "uj": false,
    "csoport": "top",
    "eredet": "igen",
+   "fotok": "A fehér karosszéria egyenletes, sérülés nem látszik. A fekete felni nem gyári. Az üléseken huzat van, nézzetek alá. Sima rádió van benne, érintőképernyő nélkül.",
    "kepek": [
     "https://img.hasznaltautocdn.com/640x480/23698215/33569642.jpg",
     "https://img.hasznaltautocdn.com/640x480/23698215/33569651.jpg",
@@ -41,8 +81,7 @@
     "https://img.hasznaltautocdn.com/640x480/23698215/33569662.jpg",
     "https://img.hasznaltautocdn.com/640x480/23698215/33569689.jpg",
     "https://img.hasznaltautocdn.com/640x480/23698215/33569687.jpg"
-   ],
-   "fotok": "A fehér karosszéria egyenletes, sérülés nem látszik. A fekete felni nem gyári. Az üléseken huzat van, nézzetek alá. Sima rádió van benne, érintőképernyő nélkül."
+   ]
   },
   {
    "id": "23762164",
@@ -54,7 +93,7 @@
    "hely": "Győr",
    "elado": "Men's Car Kft.",
    "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_challenge_skyactiv-g_120_1_ev_garancia-23762164",
-   "jo": "A képek és a papírok alapján ez a legjobb autó a listán. 2018 óta minden évben Mazda-szervizben járt, utoljára 2026 májusában. Navigáció, automata klíma, 1 év vagy 20 ezer kilométer garancia, műszaki 2028 novemberéig.",
+   "jo": "A képek és a papírok alapján ez a legszebb állapotú CX-3. 2018 óta minden évben Mazda-szervizben járt, utoljára 2026 májusában. Navigáció, automata klíma, 1 év vagy 20 ezer kilométer garancia, műszaki 2028 novemberéig.",
    "figyelj": "4,85 millió, tehát kb. 350 ezret kellene alkudni. Ez nehéz lesz, de egy telefont megér. 125 ezer kilométert futott, Ausztriából jött. Az eladó szerint egy elem fényezése nem gyári. A nyári gumik cserére érnek.",
    "cimke": "A legjobb állapotú",
    "kerdes": "Mennyi az utolsó ára, és melyik elem volt újrafényezve?",
@@ -65,11 +104,12 @@
     "Gyári könnyűfém felni"
    ],
    "muszaki": "2028/11",
-   "ellenorizve": "2026-12-27",
+   "ellenorizve": "2027-01-02",
    "elozo_ar": null,
    "uj": false,
    "csoport": "top",
    "eredet": "nem, Ausztriából jött",
+   "fotok": "Gyöngyházfehér, sérülés nem látszik, a belseje tiszta, a gyári ülések szépek. Az órán 125 493 kilométer van, ez illik a szerviztörténethez. Két kulcs és egy friss, hibát nem jelző állapotfelmérés is látszik.",
    "kepek": [
     "https://img.hasznaltautocdn.com/640x480/23762164/34243897.jpg",
     "https://img.hasznaltautocdn.com/640x480/23762164/34243898.jpg",
@@ -77,46 +117,7 @@
     "https://img.hasznaltautocdn.com/640x480/23762164/34243900.jpg",
     "https://img.hasznaltautocdn.com/640x480/23762164/34243901.jpg",
     "https://img.hasznaltautocdn.com/640x480/23762164/34243902.jpg"
-   ],
-   "fotok": "Gyöngyházfehér, sérülés nem látszik, a belseje tiszta, a gyári ülések szépek. Az órán 125 493 kilométer van, ez illik a szerviztörténethez. Két kulcs és egy friss, hibát nem jelző állapotfelmérés is látszik."
-  },
-  {
-   "id": "23756712",
-   "nev": "Kia Stonic 1.4 EX Prémium",
-   "ev": "2018/8",
-   "km": 66000,
-   "ar": 4590000,
-   "valto": "kézi",
-   "hely": "Pápa",
-   "elado": "Euro MOTAXAUTÓ Kft. (kereskedő)",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_ex_premium_66000kmszervizkonyves_gyonyoru_szepkamera_ules_kormany_futesgarancia8alufeln-23756712",
-   "jo": "Ez felel meg a legtöbb szempontnak: 66 ezer kilométer, kis méret, turbó nélküli benzinmotor, kereskedő, gazdag felszereltség. 90 ezer forint alkuval már 4,5 millió.",
-   "figyelj": "Gyengébb a motorja, mint a CX-3-nak: 99 lóerő. A hirdetés garanciát említ, de nem írja le, mire szól. A 66 ezer kilométert papírral igazoltassátok.",
-   "cimke": "A legtöbb szempontnak megfelel",
-   "kerdes": "Honnan jött az autó, és el tudják-e küldeni a szervizkönyv és az óraállás fotóját?",
-   "felszereltseg": [
-    "Ülésfűtés",
-    "Kormányfűtés",
-    "Tolatókamera",
-    "Tempomat",
-    "Navigáció",
-    "Sávtartó"
-   ],
-   "muszaki": "2028/11",
-   "ellenorizve": "2026-12-27",
-   "elozo_ar": null,
-   "uj": false,
-   "csoport": "top",
-   "eredet": "nem írják",
-   "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23756712/34503502.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23756712/34503512.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23756712/34503519.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23756712/34503521.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23756712/34503523.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23756712/34503522.jpg"
-   ],
-   "fotok": "Sötétbarna, tiszta karosszéria, rendezett belső, a kormány bőre kissé kifényesedett. Az óraállásról és a szervizkönyvről nincs kép. Az egyik fotón ideiglenes rendszám látszik, ezért valószínűleg külföldről jött."
+   ]
   },
   {
    "id": "23861818",
@@ -128,7 +129,7 @@
    "hely": "Sopron",
    "elado": "Körforgalom 2005 Kft. (kereskedő)",
    "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.2t_comfort-23861818",
-   "jo": "Ez a legolcsóbb C-HR a listán, és ez futott a legkevesebbet a három közül. A hirdetés szerint vezetett szervizkönyve van. Toyota-szervizzel 185 ezer kilométerig garancia is kérhető rá.",
+   "jo": "Ez a legolcsóbb C-HR a listán, és ez futott kevesebbet a kettő közül. A hirdetés szerint vezetett szervizkönyve van. Toyota-szervizzel 185 ezer kilométerig garancia is kérhető rá.",
    "figyelj": "4,85 millió, tehát kb. 350 ezret kellene alkudni. Kis turbós motorja van. A hirdetés csak garantált kilométert említ, garanciát nem.",
    "fotok": "Szürkésezüst, sérülés nem látszik, a belseje nagyon tiszta. Az órán 122 429 kilométer van, egyezik a hirdetéssel. A szervizkönyvről nincs kép.",
    "cimke": "A legolcsóbb C-HR",
@@ -141,18 +142,15 @@
     "Könnyűfém felni"
    ],
    "muszaki": "2027/12",
-   "ellenorizve": "2026-12-27",
+   "ellenorizve": "2027-01-02",
    "elozo_ar": null,
    "uj": false,
    "csoport": "kedvenc",
    "eredet": "nem írják",
    "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23861818/35654439.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23861818/35654437.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23861818/35600226.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23861818/35654445.jpg",
     "https://img.hasznaltautocdn.com/640x480/23861818/35600540.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23861818/35654441.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23861818/35654445.jpg"
+    "https://img.hasznaltautocdn.com/640x480/23861818/35600226.jpg"
    ]
   },
   {
@@ -179,7 +177,7 @@
     "Kulcs nélküli indítás"
    ],
    "muszaki": "2028/9",
-   "ellenorizve": "2026-12-27",
+   "ellenorizve": "2027-01-02",
    "elozo_ar": null,
    "uj": false,
    "csoport": "kedvenc",
@@ -194,41 +192,120 @@
    ]
   },
   {
-   "id": "23847391",
-   "nev": "Toyota C-HR 1.8 Hybrid Comfort Business",
-   "ev": "2019/3",
-   "km": 169000,
-   "ar": 4990000,
+   "elozo_ar": null,
+   "uj": true,
+   "ellenorizve": "2027-01-02",
+   "id": "23826589",
+   "nev": "Honda HR-V 1.5 Executive CVT",
+   "ev": "2017/2",
+   "km": 122266,
+   "ar": 4690000,
    "valto": "automata",
-   "hely": "Budapest XIII.",
-   "elado": "Hibridauto.hu Magyarország Kft.",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.8_hybrid_comfort_business_e-cvt_2_tulaj_vegig_szervizelt_1_plusz_2_ev_garancia-23847391",
-   "jo": "Hibrid és automata. A hirdetés szerint végig szervizelték, 1 év garanciával adják, ami 3 évre bővíthető.",
-   "figyelj": "4,99 millió, tehát kb. 490 ezret kellene alkudni, ez alig reális. Közel 170 ezer kilométert futott, ezért a Toyota-garanciából legfeljebb 15 ezer kilométer maradt. A hibrid akkumulátort Toyota-szervizben nézessétek meg.",
-   "fotok": "Fekete, sérülés nem látszik, a belseje rendben van. Az órán 169 925 kilométer van. Ég a guminyomás-figyelmeztető lámpa, erre kérdezzetek rá. A szervizkönyvről nincs kép.",
-   "cimke": "Hibrid, automata",
-   "kerdes": "Megvan-e a hibrid akkumulátor friss mérése, és mennyit engednek az árból?",
+   "hely": "Kiskunfélegyháza",
+   "elado": "Automonte Kft. (kereskedő)",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/honda/hr-v/honda_hr-v_1.5_executive_cvt_vegig_vezetett_szervizkonyv-23826589",
+   "jo": "A legjobban igazolt múltú automata a listán. Szervizkönyvében kilenc bejegyzés látszik ugyanattól az olasz Honda-szerviztől, 2017-től 2025-ig. Turbó nélküli motor, gazdag felszereltség, nagy, 470 literes csomagtartó. A kereskedő legfeljebb 1 év garanciát ad.",
+   "figyelj": "4,69 millió, tehát kb. 190 ezret kell alkudni. Van mivel: a műszakija most januárban lejár, és a képeken 2025, 107 ezer kilométer után nem látszik szerviz. Kérjetek friss műszakit és szervizt az árba. Kérdezzétek meg, mikor cseréltek olajat az automata váltóban. Sérülésmentességet nem írnak: méressétek meg a fényezést.",
+   "fotok": "Szürke, sérülés nem látszik, a félbőr belső szép. A szervizkönyv lapjai jól olvashatók, a kilométerek egyenletesen nőnek. Az óraállás nem olvasható. A képek ősziek.",
+   "cimke": "A legjobb automata",
+   "kerdes": "Mennyi az utolsó ára friss műszakival, és volt-e szerviz 2025 óta?",
    "felszereltseg": [
-    "Távolságtartó tempomat",
-    "Ülésfűtés",
+    "Navigáció",
     "Tolatókamera",
+    "Panorámatető",
     "Kétzónás klíma",
-    "Sávtartó",
+    "LED fényszóró",
     "Kulcs nélküli indítás"
    ],
-   "muszaki": "2027/5",
-   "ellenorizve": "2026-12-27",
-   "elozo_ar": null,
-   "uj": false,
-   "csoport": "kedvenc",
-   "eredet": "nem írják",
+   "muszaki": "2027/1",
+   "csoport": "alternativa",
+   "eredet": "nem, Olaszországból jött",
+   "engedmeny": "2017-es évjárat",
    "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23847391/35392926.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23847391/35392922.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23847391/35392911.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23847391/35392915.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23847391/35392919.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23847391/35392916.jpg"
+    "https://img.hasznaltautocdn.com/640x480/23826589/35100136.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23826589/35100137.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23826589/35100138.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23826589/35100139.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23826589/35100143.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23826589/35100140.jpg"
+   ]
+  },
+  {
+   "elozo_ar": null,
+   "uj": true,
+   "ellenorizve": "2026-12-30",
+   "id": "23870649",
+   "nev": "Kia Stonic 1.0 T-GDI Style DCT",
+   "ev": "2022/8",
+   "km": 29960,
+   "ar": 4490000,
+   "valto": "automata",
+   "hely": "Sásd",
+   "elado": "Ada-Car Kft. (kereskedő)",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.0_t-gdi_style_dct_magyarfriss_szervizuj_gumi-23870649",
+   "jo": "A legfiatalabb és legkevesebbet futott autó a listán, alku nélkül is belefér. Itthon helyezték először forgalomba. A hirdetés szerint végig vezetett a szervizkönyve, friss a szervize, és 2 év szavatosságot vállalnak rá.",
+   "figyelj": "Feltűnően olcsó: hasonló, idősebb automata Stonicért is 4,8–5 milliót kérnek. Derítsétek ki az okát, és kérjetek igazolást a kilométerről és a sérülésmentességről, mert erről a hirdetés nem ír. Kis turbós motorja és duplakuplungos váltója van. Bőrt írnak, de a képeken részben szövet az ülés.",
+   "fotok": "Szürke, magyar rendszámos, sérülés nem látszik, a kormány és az ülések szépek. Az órán 29 998 kilométer van, illik a hirdetéshez. A szervizkönyvről nincs kép.",
+   "cimke": "A legfiatalabb automata",
+   "kerdes": "Miért ennyi az ára, volt-e sérülése, és elküldik-e a szervizkönyv fotóját?",
+   "felszereltseg": [
+    "Automata klíma",
+    "Tolatókamera",
+    "Ülésfűtés",
+    "Kormányfűtés",
+    "Tempomat",
+    "Sávtartó"
+   ],
+   "muszaki": "2028/9",
+   "csoport": "alternativa",
+   "eredet": "igen",
+   "engedmeny": "kis turbós motor",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23870649/35709129.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23870649/35709094.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23870649/35709156.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23870649/35709192.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23870649/35709177.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23870649/35709200.jpg"
+   ]
+  },
+  {
+   "elozo_ar": null,
+   "uj": true,
+   "ellenorizve": "2027-01-02",
+   "id": "23872097",
+   "nev": "Mazda CX-3 2.0 Takumi",
+   "ev": "2017/7",
+   "km": 145122,
+   "ar": 4690000,
+   "valto": "automata",
+   "hely": "Kiskunfélegyháza",
+   "elado": "TamNet Kft. – VanAuto (kereskedő)",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_takumi_automata_1tulaj-headup-ledfenyszoro-kamera-23872097",
+   "jo": "A bizonyított, turbó nélküli Mazda-motor hagyományos automata váltóval és gazdag felszereltséggel. A hirdetés szerint egy tulajdonosa volt, és vezetett szervizkönyve van. Műszaki 2028 júliusáig.",
+   "figyelj": "4,69 millió, tehát kb. 190 ezret kell alkudni. A képek nyáriak, tehát hónapok óta árulhatják: ez jó érv az alkuhoz. 145 ezer kilométert futott. Garanciát, eredetet és sérülésmentességet nem írnak: ezekre kérdezzetek rá.",
+   "fotok": "Fekete, sérülés nem látszik. A barna bőr ülések szépek, a vezetőülés széle kissé gyűrött. Az óraállás nem olvasható, a szervizkönyvről nincs kép.",
+   "cimke": "Automata CX-3",
+   "kerdes": "Le tudják-e kérni a Mazda digitális szerviztörténetét, és adnak-e garanciát?",
+   "felszereltseg": [
+    "Bőrülés",
+    "Navigáció",
+    "Tolatókamera",
+    "Ülésfűtés",
+    "Szélvédő előtti kijelző",
+    "LED fényszóró"
+   ],
+   "muszaki": "2028/7",
+   "csoport": "alternativa",
+   "eredet": "nem írják",
+   "engedmeny": "2017-es évjárat",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23872097/35727194.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23872097/35727191.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23872097/35727197.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23872097/35727215.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23872097/35727255.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23872097/35727276.jpg"
    ]
   },
   {
@@ -241,7 +318,7 @@
    "hely": "Budapest",
    "elado": "A Megbízható Kereskedésem Kft.",
    "url": "https://www.hasznaltauto.hu/szemelyauto/hyundai/kona/hyundai_kona_1.0_t-gdi_life_edition_20_77e_km_magyarorszagi_garancia-23698040",
-   "jo": "Két évvel fiatalabb a többinél, 77 ezer kilométerrel, pont 4,5 millió körül. Itthon vették újonnan, vezetett szervizkönyve van, és az ár 1 év garanciát tartalmaz. A Kona a német műszaki vizsgákon jobb az átlagnál.",
+   "jo": "2020-as, 77 ezer kilométerrel, pont 4,5 millió körül. Itthon vették újonnan, vezetett szervizkönyve van, és az ár 1 év garanciát tartalmaz. A Kona a német műszaki vizsgákon jobb az átlagnál.",
    "figyelj": "Kis turbós, háromhengeres motorja van. Kérjétek el a szervizszámlákat, ennél a motornál fontos a rendszeres olajcsere.",
    "fotok": "Élénkkék, magyar rendszámos, sérülés nem látszik, a belseje tiszta. A képeken a kilométer nem olvasható, a szervizkönyvről nincs kép.",
    "cimke": "A legjobb csere",
@@ -254,7 +331,7 @@
     "Könnyűfém felni"
    ],
    "muszaki": "2028/9",
-   "ellenorizve": "2026-12-27",
+   "ellenorizve": "2027-01-02",
    "elozo_ar": null,
    "uj": false,
    "csoport": "alternativa",
@@ -263,180 +340,24 @@
    "kepek": [
     "https://img.hasznaltautocdn.com/640x480/23698040/33430837.jpg",
     "https://img.hasznaltautocdn.com/640x480/23698040/33430917.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23698040/33430871.jpg",
     "https://img.hasznaltautocdn.com/640x480/23698040/33430894.jpg",
     "https://img.hasznaltautocdn.com/640x480/23698040/33430949.jpg",
     "https://img.hasznaltautocdn.com/640x480/23698040/33430948.jpg"
    ]
   },
   {
-   "id": "23839450",
-   "nev": "Mazda CX-3 2.0 Emotion",
-   "ev": "2017",
-   "km": 100000,
-   "ar": 4499000,
-   "valto": "kézi",
-   "hely": "Budapest XXI.",
-   "elado": "Aero-Car Bt. (kereskedő)",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_emotion_100_ezer_km_magyar_szkonyv_garazsbol-23839450",
-   "jo": "Pont 4,5 millió, itthon vették újonnan, 100 ezer kilométer van benne. A hirdetés szerint végig vezetett a szervizkönyve, és sérülésmentes. Műszaki 2028 augusztusáig.",
-   "figyelj": "Egyszerűbb felszereltség, kézi klímával. Garanciát nem említenek, ezt alkudjátok ki.",
-   "fotok": "Fehér, magyar rendszámos, sérülés nem látszik, az ülések jók. A képek gyengék, a kilométer nem olvasható, a szervizkönyvről nincs kép.",
-   "cimke": "A legközelebb a 4,5 millióhoz",
-   "kerdes": "Ad-e a kereskedő garanciát, és elküldi-e a szervizkönyv fotóját?",
-   "felszereltseg": [
-    "Tolatóradar",
-    "Kézi klíma",
-    "Könnyűfém felni",
-    "6 hangszóró"
-   ],
-   "muszaki": "2028/8",
-   "ellenorizve": "2026-12-27",
-   "elozo_ar": null,
-   "uj": false,
-   "csoport": "alternativa",
-   "eredet": "igen",
-   "engedmeny": "2017-es évjárat",
-   "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23839450/35281768.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23839450/35281773.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23839450/35281775.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23839450/35281770.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23839450/35281778.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23839450/35281780.jpg"
-   ],
-   "nagyit": 1.42
-  },
-  {
-   "id": "23844541",
-   "nev": "Mazda CX-3 2.0 Revolution",
-   "ev": "2016/1",
-   "km": 102600,
-   "ar": 4795000,
-   "valto": "kézi",
-   "hely": "Kecskemét",
-   "elado": "Malbek Auto Kft. (kereskedő)",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_revolution_serulesmentes-23844541",
-   "jo": "Két évvel idősebb, cserébe ez a gazdag Revolution felszereltség: bőr, navigáció, kamera, ülés- és kormányfűtés. A hirdetés szerint egy tulajdonosa volt, és 1–3 év garanciával adják. Műszaki 2028 decemberéig.",
-   "figyelj": "4,8 millió, tehát kb. 300 ezret kellene alkudni. Tíz éves lesz. A szervizkönyvet nem említik. Valószínűleg Németországból jött, mert német Mazda-kereskedés szőnyege van benne.",
-   "fotok": "Sötétkékes fekete, sérülés nem látszik, a bőr szép. Az órán 102 592 kilométer van, egyezik a hirdetéssel. A motorháztető néhány képen fakóbbnak tűnik, ez lehet a fény is: méressétek meg a fényezést.",
-   "cimke": "Revolution felszereltség",
-   "kerdes": "Le tudják-e kérni a Mazda digitális szerviztörténetét?",
-   "felszereltseg": [
-    "Bőrülés",
-    "Navigáció",
-    "Tolatókamera",
-    "Ülésfűtés",
-    "Kormányfűtés",
-    "Holttérfigyelő",
-    "Vonóhorog"
-   ],
-   "muszaki": "2028/12",
-   "ellenorizve": "2026-12-27",
-   "elozo_ar": null,
-   "uj": false,
-   "csoport": "alternativa",
-   "eredet": "nem írják",
-   "engedmeny": "2016-os évjárat",
-   "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23844541/35355267.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23844541/35355270.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23844541/35355268.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23844541/35355276.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23844541/35355273.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23844541/35355282.jpg"
-   ]
-  },
-  {
-   "id": "23802318",
-   "nev": "Mazda CX-3 2.0 Revolution",
-   "ev": "2017/11",
-   "km": 33000,
-   "ar": 4750000,
-   "valto": "automata",
-   "hely": "Budapest XVII.",
-   "elado": "Ez Plusz 85 Kft. (kereskedő)",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_revolution_automata_33ekm-1tulaj-led-bor-navi-akcios_ar-23802318",
-   "jo": "Ha igaz a 33 ezer kilométer, ez a legjobb vétel az egész listán: automata, Revolution felszereltség, bőr, navigáció, eredeti fényezés.",
-   "figyelj": "Túl szépnek tűnik. Kilenc év alatt ez évi 3700 kilométer. Szervizkönyvet és garanciát nem említenek. Az egyik oldalon 4,75, a másikon 4,99 millió az ára. Csak igazolt kilométerrel vegyétek meg.",
-   "fotok": "Sötétszürke, a bőr és a kormány állapota illik a kevés kilométerhez. Az óraállásról és papírokról viszont egyetlen kép sincs. Németországból jött, ideiglenes rendszámmal.",
-   "cimke": "Csak igazolt kilométerrel",
-   "kerdes": "Le tudják-e kérni a Mazda digitális szerviztörténetét még a megtekintés előtt?",
-   "felszereltseg": [
-    "Bőrülés",
-    "Navigáció",
-    "Tolatókamera",
-    "Ülésfűtés",
-    "Szélvédőre vetített kijelző",
-    "Holttérfigyelő"
-   ],
-   "muszaki": "2028/12",
-   "ellenorizve": "2026-12-27",
-   "elozo_ar": null,
-   "uj": false,
-   "csoport": "alternativa",
-   "eredet": "nem, Németországból jött",
-   "engedmeny": "2017-es évjárat, igazolatlan kilométer",
-   "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23802318/34795083.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23802318/34795084.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23802318/34795080.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23802318/34795081.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23802318/34795087.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23802318/34795082.jpg"
-   ]
-  },
-  {
-   "id": "23856451",
-   "nev": "Kia Stonic 1.4 LX Exclusive",
-   "ev": "2019/4",
-   "km": 77700,
-   "ar": 4699000,
-   "valto": "kézi",
-   "hely": "Pápa",
-   "elado": "Elegance Autó 2006 Kft.",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_lx_exclusive_elso_tualj_navi_kamera_osszes_assist_serulesmentes_77700kmvegig_vezetett-23856451",
-   "jo": "A képek alapján ez a legszebb Stonic a listán: navigáció, tolatókamera, ülés- és kormányfűtés, holttérfigyelő. Az óraállást lefotózták, egyezik a hirdetéssel. A hirdetés szerint a szervizkönyve végig vezetett.",
-   "figyelj": "4,7 millió, tehát kb. 200 ezret kell alkudni. 109 ezerrel drágább, mint a másik pápai Stonic, és 12 ezer kilométerrel többet futott. Egy úttal mindkettőt meg lehet nézni.",
-   "cimke": "A legjobban felszerelt",
-   "kerdes": "Honnan jött az autó, és el tudják-e küldeni a szervizkönyv fotóját?",
-   "felszereltseg": [
-    "Navigáció",
-    "Tolatókamera",
-    "Ülésfűtés",
-    "Kormányfűtés",
-    "Holttérfigyelő",
-    "Sávtartó"
-   ],
-   "muszaki": "",
-   "ellenorizve": "2026-12-27",
-   "elozo_ar": null,
-   "uj": false,
-   "csoport": "jo",
-   "eredet": "nem írják",
-   "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23856451/35523793.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23856451/35523791.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23856451/35523792.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23856451/35523794.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23856451/35523796.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23856451/35523797.jpg"
-   ],
-   "fotok": "Ezüst, sérülés nem látszik, az ülések tiszták. Az órán 77 860 kilométer van. A szervizkönyvről nincs kép. A szélvédőn külföldinek látszó matrica van, ezért lehet, hogy behozták."
-  },
-  {
-   "id": "23410340",
+   "id": "23879737",
    "nev": "Mazda CX-3 2.0 Challenge",
    "ev": "2018/3",
    "km": 151663,
-   "ar": 4699000,
+   "ar": 4599000,
    "valto": "kézi",
    "hely": "Kaposvár",
    "elado": "Bull-Car Kft. (kereskedő)",
-   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_challenge_vegig_vezetett_szervizkonyv-23410340",
-   "jo": "Jobban felszerelt, mint a szegedi CX-3, és olcsóbb is. Németországban végig Mazda-szervizbe járt, ez a képeken követhető 2025 márciusáig. Tavasz óta árulják, ezért jó eséllyel engednek az árából.",
-   "figyelj": "4,7 millió, tehát kb. 200 ezret kell alkudni. 152 ezer kilométer van benne. A következő szerviz 2026 márciusában vagy 146 665 kilométernél lett volna esedékes, erről nincs papír a képeken. A műszakija 2027 márciusában lejár.",
-   "cimke": "Van helye az alkunak",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_challenge_vegig_vezetett_szervizkonyv-23879737",
+   "jo": "100 ezer forinttal olcsóbb lett. Jobban felszerelt, mint a szegedi CX-3, és olcsóbb is. Németországban végig Mazda-szervizbe járt, ez a képeken követhető 2025 márciusáig. Tavasz óta árulják, ezért jó eséllyel tovább engednek az árából.",
+   "figyelj": "4,6 millió, tehát már csak kb. 100 ezret kell alkudni. 152 ezer kilométer van benne. A következő szerviz 2026 márciusában vagy 146 665 kilométernél lett volna esedékes, erről nincs papír a képeken. A műszakija 2027 márciusában lejár. Garanciát nem említenek.",
+   "cimke": "100 ezerrel olcsóbb lett",
    "kerdes": "Megvolt-e a 2026-os szerviz, és odaadják-e 4,5 millióért friss műszakival?",
    "felszereltseg": [
     "Ülésfűtés",
@@ -447,20 +368,133 @@
     "Kulcs nélküli indítás"
    ],
    "muszaki": "2027/3",
-   "ellenorizve": "2026-12-27",
-   "elozo_ar": null,
+   "ellenorizve": "2027-01-02",
+   "elozo_ar": 4699000,
    "uj": false,
    "csoport": "jo",
    "eredet": "nem, Németországból jött",
+   "fotok": "Kék, sérülés nem látszik, a motortér rendezett, a kormány bőre kopott. A képek tavasziak, tehát hónapok óta árulják: van helye az alkunak.",
    "kepek": [
-    "https://img.hasznaltautocdn.com/640x480/23410340/29921615.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23410340/29921638.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23410340/29921651.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23410340/29921660.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23410340/29921664.jpg",
-    "https://img.hasznaltautocdn.com/640x480/23410340/29921667.jpg"
+    "https://img.hasznaltautocdn.com/640x480/23879737/35823008.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23879737/35823010.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23879737/35823012.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23879737/35823014.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23879737/35823031.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23879737/35823032.jpg"
+   ]
+  },
+  {
+   "elozo_ar": null,
+   "uj": true,
+   "ellenorizve": "2026-12-30",
+   "id": "23834735",
+   "nev": "Kia Stonic 1.4 EX Limited",
+   "ev": "2018/12",
+   "km": 59000,
+   "ar": 4499000,
+   "valto": "kézi",
+   "hely": "Dunaharaszti",
+   "elado": "GFR Invest Kft. (kereskedő)",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_ex_limited_6at_teli_nyari_alukerekkel_akar_1ev_garanciaval_azonnal_viheto-23834735",
+   "jo": "Kevés kilométer, turbó nélküli motor, és alku nélkül is belefér. A hirdetés szerint egy tulajdonosa volt, végig Kia-szervizbe járt, balesetmentes, és akár 1 év garanciát adnak. Téli és nyári kerék is jár hozzá.",
+   "figyelj": "A címében automata szerepel, de a képeken kézi váltós. Az autó kijelzője szerint a szervize néhány napja esedékes: kérjétek az árba. Egyszerűbb felszereltség, hátul tekerős ablakokkal. A kilométert papírral igazoltassátok. A műszakija 2027 decemberéig szól.",
+   "fotok": "Sötétszürke, sérülés nem látszik, az ülések nagyon szépek. A teljes óraállás nem olvasható, a szervizkönyvről nincs kép. A szélvédőn külföldi matricának látszó jelzés van, ezért valószínűleg behozták.",
+   "cimke": "Kevés kilométer, jó ár",
+   "kerdes": "Elküldik-e a szervizkönyv és az óraállás fotóját, és pontosan mire szól a garancia?",
+   "felszereltseg": [
+    "Tempomat",
+    "Kézi klíma",
+    "Bluetooth",
+    "Esőérzékelő",
+    "Téli és nyári kerék"
    ],
-   "fotok": "Kék, sérülés nem látszik, a motortér rendezett, a kormány bőre kopott. A képek tavasziak, tehát hónapok óta árulják: van helye az alkunak."
+   "muszaki": "2027/12",
+   "csoport": "jo",
+   "eredet": "nem írják",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23834735/35211095.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23834735/35211086.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23834735/35211111.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23834735/35211113.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23834735/35211119.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23834735/35211126.jpg"
+   ]
+  },
+  {
+   "id": "23756712",
+   "nev": "Kia Stonic 1.4 EX Prémium",
+   "ev": "2018/8",
+   "km": 66000,
+   "ar": 4590000,
+   "valto": "kézi",
+   "hely": "Pápa",
+   "elado": "Euro MOTAXAUTÓ Kft. (kereskedő)",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_ex_premium_66000kmszervizkonyves_gyonyoru_szepkamera_ules_kormany_futesgarancia8alufeln-23756712",
+   "jo": "Ez felel meg a legtöbb szempontnak: 66 ezer kilométer, kis méret, turbó nélküli benzinmotor, kereskedő, gazdag felszereltség. 90 ezer forint alkuval már 4,5 millió.",
+   "figyelj": "Gyengébb a motorja, mint a CX-3-nak: 99 lóerő. A hirdetés garanciát említ, de nem írja le, mire szól. A 66 ezer kilométert papírral igazoltassátok.",
+   "cimke": "Kevés kilométer, gazdag felszereltség",
+   "kerdes": "Honnan jött az autó, és el tudják-e küldeni a szervizkönyv és az óraállás fotóját?",
+   "felszereltseg": [
+    "Ülésfűtés",
+    "Kormányfűtés",
+    "Tolatókamera",
+    "Tempomat",
+    "Navigáció",
+    "Sávtartó"
+   ],
+   "muszaki": "2028/11",
+   "ellenorizve": "2027-01-02",
+   "elozo_ar": null,
+   "uj": false,
+   "csoport": "jo",
+   "eredet": "nem írják",
+   "fotok": "Sötétbarna, tiszta karosszéria, rendezett belső, a kormány bőre kissé kifényesedett. Az óraállásról és a szervizkönyvről nincs kép. Az egyik fotón ideiglenes rendszám látszik, ezért valószínűleg külföldről jött.",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23756712/34503502.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23756712/34503512.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23756712/34503519.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23756712/34503521.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23756712/34503523.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23756712/34503522.jpg"
+   ]
+  },
+  {
+   "id": "23882260",
+   "nev": "Kia Stonic 1.4 LX Exclusive",
+   "ev": "2019/4",
+   "km": 77700,
+   "ar": 4699000,
+   "valto": "kézi",
+   "hely": "Pápa",
+   "elado": "Elegance Autó 2006 Kft.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_lx_exclusive_elso_tualj_navi_kamera_osszes_assist_serulesmentes_77700kmvegig_vezetett-23882260",
+   "jo": "A képek alapján ez a legszebb Stonic a listán: navigáció, tolatókamera, ülés- és kormányfűtés, holttérfigyelő. Az óraállást lefotózták, egyezik a hirdetéssel. A hirdetés szerint a szervizkönyve végig vezetett.",
+   "figyelj": "4,7 millió, tehát kb. 200 ezret kell alkudni. Érv lehet, hogy a műszakija 2027 áprilisában lejár, és hogy a téli gumiért külön 80 ezer forintot kérnek. Garanciát csak a kilométerre vállalnak. A másik pápai Stonicnál 109 ezerrel drágább. Egy úttal mindkettőt meg lehet nézni.",
+   "cimke": "A legjobban felszerelt",
+   "kerdes": "Honnan jött az autó, és el tudják-e küldeni a szervizkönyv fotóját?",
+   "felszereltseg": [
+    "Navigáció",
+    "Tolatókamera",
+    "Ülésfűtés",
+    "Kormányfűtés",
+    "Holttérfigyelő",
+    "Sávtartó"
+   ],
+   "muszaki": "2027/4",
+   "ellenorizve": "2026-12-30",
+   "elozo_ar": null,
+   "uj": false,
+   "csoport": "jo",
+   "eredet": "nem írják",
+   "fotok": "Ezüst, sérülés nem látszik, az ülések tiszták. Az órán 77 860 kilométer van. A szervizkönyvről nincs kép. A szélvédőn külföldinek látszó matrica van, ezért lehet, hogy behozták.",
+   "kepek": [
+    "https://img.hasznaltautocdn.com/640x480/23882260/35857334.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23882260/35857340.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23882260/35857336.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23882260/35857341.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23882260/35857343.jpg",
+    "https://img.hasznaltautocdn.com/640x480/23882260/35857346.jpg"
+   ]
   },
   {
    "id": "23821565",
@@ -470,19 +504,26 @@
    "ar": 4590000,
    "valto": "automata",
    "hely": "Budapest XVII.",
-   "elado": "nem derül ki, hogy kereskedő-e",
+   "elado": "Kereskedésként szerepel, magánnéven",
    "url": "https://www.hasznaltauto.hu/szemelyauto/kia/niro/kia_niro_hev_1.6_gdi_lx_dct-23821565",
    "jo": "Hibrid, keveset fogyaszt, és a korához képest keveset futott. A hirdetés szerint végig vezetett szervizkönyve van. Kamera, tempomat, 427 literes csomagtartó.",
-   "figyelj": "A hirdetésben magánnév szerepel, garanciát nem említenek. Duplakuplungos a váltója. A kuplung vezérlőegysége miatt külföldön visszahívták ezt a típust: Kia-szervizben kérdezzétek meg az alvázszám alapján, érinti-e.",
-   "cimke": "A legjobb automata",
-   "kerdes": "Kereskedő vagy magánszemély adja el, és el tudják-e küldeni az óraállás és a szervizkönyv fotóját?",
-   "felszereltseg": [],
+   "figyelj": "4,59 millió, tehát kb. 90 ezret kell alkudni. Az oldal kereskedésként tünteti fel, de magánnév szerepel benne, és garanciát nem említenek. Duplakuplungos a váltója. A kuplung vezérlőegysége miatt külföldön visszahívták ezt a típust: Kia-szervizben kérdezzétek meg az alvázszám alapján, érinti-e.",
+   "cimke": "Hibrid, automata",
+   "kerdes": "Adnak-e garanciát, és el tudják-e küldeni az óraállás és a szervizkönyv fotóját?",
+   "felszereltseg": [
+    "Navigáció",
+    "Tolatókamera",
+    "Tempomat",
+    "Digitális klíma",
+    "Apple CarPlay, Android Auto"
+   ],
    "muszaki": "",
-   "ellenorizve": "2026-12-25",
+   "ellenorizve": "2027-01-02",
    "elozo_ar": null,
    "uj": false,
    "csoport": "jo",
    "eredet": "nem írják",
+   "fotok": "Sötétkék, szép állapotúnak látszik, félbőr belsővel. Csak 6 kép van róla, óraállás és szervizkönyv nincs köztük.",
    "kepek": [
     "https://img.hasznaltautocdn.com/640x480/23821565/35038322.jpg",
     "https://img.hasznaltautocdn.com/640x480/23821565/35038324.jpg",
@@ -490,11 +531,75 @@
     "https://img.hasznaltautocdn.com/640x480/23821565/35038327.jpg",
     "https://img.hasznaltautocdn.com/640x480/23821565/35034063.jpg",
     "https://img.hasznaltautocdn.com/640x480/23821565/35038329.jpg"
-   ],
-   "fotok": "Sötétkék, szép állapotúnak látszik, félbőr belsővel. Csak 6 kép van róla, óraállás és szervizkönyv nincs köztük."
+   ]
   }
  ],
  "kiesett": [
+  {
+   "nev": "Kia Niro 1.6 hibrid, Kaposvár, 2020-as, 128 ezer km",
+   "ok": "Automata és jól felszerelt, de 4,89 milliót kérnek érte, és garanciát csak a kilométerre vállalnak.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/niro/kia_niro_hev_1.6_gdi_platinum_dct_128000kmtempomatnavikamerafelbor-23805561"
+  },
+  {
+   "nev": "Mazda CX-3 Takumi Plus, Győr, 113 ezer km",
+   "ok": "Nagyon jól felszerelt, de 2017-es, 4,85 millió, és garanciát nem írnak.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_takumi_plus_serulesmentesszervizkonyvhead-upbornavikamera18_alu-23324860"
+  },
+  {
+   "nev": "Kia Stonic 1.4, Pápa, 2020-as",
+   "ok": "A szervizkönyvében 2024 márciusa és 2026 augusztusa között, kb. 70 ezer kilométeren át nem látszik szerviz. Az utolsónál olajcsere sem volt. Az órán 104 506 kilométer van, a hirdetésben 100 ezer.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_lx_exclusive_kamera_uleskormanyfutes_garantalt_km_serulesmentes-23882334"
+  },
+  {
+   "nev": "Toyota C-HR 1.2T Executive, 2016-os, 102 ezer km",
+   "ok": "Szép és jól felszerelt, de 4,89 millió, és sem garanciát, sem szervizkönyvet nem említenek.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.2t_executive-23714718"
+  },
+  {
+   "nev": "Hyundai Kona 1.0 T-GDI, Pécs, 60 ezer km",
+   "ok": "Magyar, egy tulajdonosa volt, és szép. De 4,69 millió, és garanciát nem írnak. A budapesti Kona olcsóbb, garanciával.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/hyundai/kona/hyundai_kona_1.0_t-gdi_comfort_magyarorszagi_elso_tulajdonostol_serulesmentes-23862137"
+  },
+  {
+   "nev": "Hyundai Kona 1.0 T-GDI Premium, Budapest, 92 ezer km",
+   "ok": "4,39 millió, márkakereskedőtől, 1 év garanciával. Jó tartalék, de a listán lévő Kona két évvel fiatalabb, és kevesebbet futott. Ennek a kormánya erősen kopott.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/hyundai/kona/hyundai_kona_1.0_t-gdi_premium_magyarorszagi_92.000_km_elso_tulajdonostol_1_ev_garancia-23691334"
+  },
+  {
+   "nev": "Mazda CX-3 Emotion, Zalaegerszeg, 70 ezer km",
+   "ok": "2016-os, lejárt a műszakija, és a kevés kilométerről nincs papír a képeken.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_emotion_70.000_km_vezetett_szervizkonyv-23774385"
+  },
+  {
+   "nev": "Mazda CX-3 Challenge, 2017-es, 90 ezer km",
+   "ok": "Garanciáról és szervizkönyvről nem írnak, és a hirdetés nagyon hiányos.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_challenge-23494698"
+  },
+  {
+   "nev": "Toyota C-HR hibrid, Budapest, 169 ezer km",
+   "ok": "4,99 milliót kérnek érte, ez a keret fölött van, és sokat futott.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/toyota/c-hr/toyota_c-hr_1.8_hybrid_comfort_business_e-cvt_2_tulaj_vegig_szervizelt_1_plusz_2_ev_garancia-23847391"
+  },
+  {
+   "nev": "Mazda CX-3 Revolution automata, 33 ezer km",
+   "ok": "A kevés kilométert semmi nem igazolja, és kétféle ára van: 4,75 és 4,99 millió.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_revolution_automata_33ekm-1tulaj-led-bor-navi-akcios_ar-23802318"
+  },
+  {
+   "nev": "Mazda CX-3 Revolution, Kecskemét",
+   "ok": "2016-os, és a szervizkönyvét nem említik. Van nála jobban igazolt.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_revolution_serulesmentes-23844541"
+  },
+  {
+   "nev": "Mazda CX-3 Emotion, Csepel",
+   "ok": "Nincs garancia, és nincs kép az óráról és a szervizkönyvről.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/mazda/cx-3/mazda_cx-3_2.0i_emotion_100_ezer_km_magyar_szkonyv_garazsbol-23839450"
+  },
+  {
+   "nev": "Kia Stonic 1.4, Zalaegerszeg, 92 ezer km",
+   "ok": "A kormánya erősen kopott, papír nincs a képeken, és drágább a többinél.",
+   "url": "https://www.hasznaltauto.hu/szemelyauto/kia/stonic/kia_stonic_1.4_mpi_ex_premium_naviulesfuteskamera-23862062"
+  },
   {
    "nev": "Mazda CX-3 Emotion, Győr, 85 ezer km",
    "ok": "Szép, de 5 milliót kérnek érte, fél milliót kellene alkudni.",
@@ -552,7 +657,7 @@
   }
  ],
  "kedvenc_cim": "Toyota C-HR",
- "kedvenc_szoveg": "4,5 millióért most nincs jó. Ez a három van hozzá a legközelebb.",
+ "kedvenc_szoveg": "4,5 millióért most nincs jó. Ez a kettő van hozzá a legközelebb.",
  "kereses": {
   "keret": "4,5 M Ft alkuval",
   "evjarat": "2018-tól",
@@ -565,14 +670,14 @@
  },
  "toplistak": {
   "kezi": [
+   "23751146",
    "23698215",
-   "23762164",
-   "23756712"
+   "23762164"
   ],
   "auto": [
-   "23821565",
-   "23847391",
-   "23802318"
+   "23826589",
+   "23870649",
+   "23872097"
   ]
  },
  "alternativa_szoveg": "Egy feltételnek nem felelnek meg, cserébe jó vételek lehetnek."
